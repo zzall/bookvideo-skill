@@ -23,7 +23,7 @@ DIST = os.path.join(HERE, "dist")
 
 REQUIRED = ["name", "display_name", "display_name_en", "description",
             "description_zh", "description_en", "version", "author"]
-PACK_FILES = ["SKILL.md", "README.md", "CHANGELOG.md", "LICENSE",
+PACK_FILES = ["SKILL.md", "README.md", "CHANGELOG.md", "LICENSE", "AUTHORS.md",
               "scripts/bookvideo.py", "references/api-contract.md",
               "references/troubleshooting.md", "assets/icon.png"]
 MAX_BYTES = 3 * 1024 * 1024

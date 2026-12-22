@@ -15,28 +15,17 @@
 
 ---
 
-## 2. 下载 / 获取
+## 2. 获取方式
 
-### 方式 A：从 GitHub 克隆（推荐，拿最新）
+**本技能在 WorkBuddy 技能市场即为官方发布版**，在市场内直接安装即可，无需另外下载源码。
 
-```bash
-# 中国大陆网络直连 GitHub HTTPS 常被重置（实测 Recv failure: Connection was reset），
-# 有 SSH key 就优先用 SSH 地址：
-git clone git@github.com:zzall/bookvideo-skill.git
-# 没有 SSH key：网页打开仓库 → Code → Download ZIP，解压即用（效果等价）
-cd bookvideo-skill
-```
+作者与版权：本技能由 Yufon（GitHub 账号 `zzall`）独立开发并维护。同源开源仓库 `zzall/bookvideo-skill` 由作者本人创建并持有，作者对其享有完整著作权与发布权；本市场版本是该项目的官方适配发布版。详见随包的 `AUTHORS.md`。
 
-### 方式 B：只要单文件
+### 只要单文件
 
-直接把 `bookvideo.py` 拷贝到任意位置即可（它零依赖，不依赖本仓库其他文件）：
+`bookvideo.py` 零依赖，直接取本技能包内的 `scripts/bookvideo.py` 即可使用，不依赖任何外部仓库。
 
-```bash
-curl -O https://raw.githubusercontent.com/zzall/bookvideo-skill/main/bookvideo.py
-# 或浏览器打开上面的 URL 另存为
-```
-
-### 方式 C：接入某个 Agent
+### 接入其他 Agent
 
 把对应 `SKILL.*.md` 复制到该 Agent 的 skills 目录，并确保它能执行 `bookvideo.py`。详见文末「各 Agent 接入」。
 
