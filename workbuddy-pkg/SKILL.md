@@ -5,7 +5,7 @@ display_name_en: "Book Video Generator"
 description: "用书名、方向或书单生成可直接发布的书单短视频。用户要做书单视频、把某本书做成短视频、按分类批量出片时使用。"
 description_zh: "输入书名、方向或书单，自动完成文案、配音、画面与字幕，产出可发布的书单短视频。"
 description_en: "Turn a book title, a category, or a reading list into a ready-to-publish book-recommendation short video."
-version: 1.0.4
+version: 1.0.5
 author: "Yufon"
 category: "内容创作"
 examples_zh: ["用《活着》生成一条书单视频", "做几条认知成长类的书单视频", "给《原则》和《心流》各生成一条视频"]
